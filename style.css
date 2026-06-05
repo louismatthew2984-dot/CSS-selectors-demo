@@ -1,0 +1,39 @@
+body{
+    background-color: orange;
+}
+.head{
+    color: darkblue;
+}
+#bglime{
+    background-color: lightgreen;
+    font-size: 40px;
+}
+
+#para{
+    color: green;
+}
+main p{
+    color: white;
+    font-size: 25px;
+}
+main ul{
+    color: white;
+}
+main > ul > li > a{
+    color: green;
+    background-color: yellow;
+}
+main>ol>section{
+    color: blue;
+}
+main>ol>article{
+    color: red;
+}
+main>ul>section>li>a{
+    color: green;
+    background-color: yellow;
+}
+main>ul>article>li>a{
+    color: blue;
+    background-color: rgba(0, 0, 255, 0.432);
+}
